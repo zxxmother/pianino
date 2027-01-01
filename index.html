@@ -45,4 +45,4 @@ $('#reset').addEventListener('click',()=>{stop();audio.pause();audio.currentTime
 root.querySelectorAll('.key').forEach(k=>{let lane=+k.dataset.lane;k.addEventListener('pointerdown',e=>{e.preventDefault();try{k.setPointerCapture(e.pointerId)}catch(_){}down(lane)});k.addEventListener('pointerup',()=>up(lane));k.addEventListener('pointercancel',()=>up(lane));k.addEventListener('lostpointercapture',()=>up(lane))});
 window.addEventListener('pagehide',()=>{stop();audio.pause();if(objectUrl)URL.revokeObjectURL(objectUrl)});
 })();
-</script></body></html>
+</script></body></html> 
